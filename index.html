@@ -48,7 +48,7 @@ ol,ul{list-style:none;margin:0;padding:0}
 .when{color:var(--soft)}.by{color:var(--soft);margin-top:4px;max-width:80ch}.by b{color:var(--ink)}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px clamp(28px,5vw,72px)}
 .two h3{margin-bottom:16px;font-size:24px}.row b{display:block}
-.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px;margin-top:28px}.shots:empty{display:none}.shots figure{margin:0}.shots img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.shots figcaption{margin-top:6px;color:var(--soft)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px;margin-top:28px}.shots:empty{display:none}.shots figure{margin:0}.shots img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.shots figcaption{margin-top:6px;color:var(--soft)}
 .contact h2{margin-bottom:12px}
 @media(max-width:860px){.hero .in,.lab,.two,.pair{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.scene text{font-size:24px}#pubs li,.row{grid-template-columns:minmax(0,1fr)}nav .in{column-gap:0;justify-content:space-between}nav a{font-size:15px}}
@@ -139,7 +139,7 @@ ol,ul{list-style:none;margin:0;padding:0}
 <div class="row"><span class="when">2012 – 2014</span><div>Scholarship of Merit, Board of Intermediate and Secondary Education, Jashore</div></div></div>
 </div></section>
 
-<section class="band" id="travel"><div class="in"><h2>Outside research</h2><p>I love traveling and seeing new places.</p><div class="shots" id="shots"></div></div></section>
+<section class="band" id="travel"><div class="in"><h2>Outside research</h2><p>I love traveling and making travel vlogs. I also run a YouTube channel where I review electronic gadgets and explain electrical engineering theory. <a id="yt" href="" hidden>Watch my channel</a></p><div class="shots" id="shots"></div></div></section>
 <footer class="band red contact" id="contact"><div class="in"><h2>Contact</h2><p>I welcome messages about PhD positions and research collaboration.</p>
 <div class="links"><a href="mailto:arnaabsaha@gmail.com">arnaabsaha@gmail.com</a></div><p style="margin-top:28px">Dhaka, Bangladesh. Last updated December 2026.</p></div></footer>
 
@@ -158,8 +158,18 @@ const pubs=[
 const $=id=>document.getElementById(id);
 $("pubs").innerHTML=pubs.map(p=>`<li><span class="when">${p[0]}</span><div><a href="https://doi.org/${p[4]}">${p[1]}</a><p class="by">${p[2].replace("Arnab Saha","<b>Arnab Saha</b>")}. <i>${p[3]}</i>${p[5]?". "+p[5]:""}</p></div></li>`).join("");
 
+// YouTube channel: paste the full address between the quotes and the link appears.
+const youtube="";
+if(youtube){$("yt").href=youtube;$("yt").hidden=false}
+
 // Travel photos: [file name, caption]
-const travel=[];
+const travel=[
+["travel-1.jpg","Morning mist over the hills, December 2019"],
+["travel-2.jpg","Boat ride on a hill river, October 2023"],
+["travel-3.jpg","By the river, October 2023"],
+["travel-4.jpg","A village in the hills, October 2023"],
+["travel-5.jpg","At a hilltop viewpoint, October 2023"],
+["travel-6.jpg","On the water, November 2025"]];
 $("shots").innerHTML=travel.map(p=>`<figure><img src="${p[0]}" alt="${p[1]}" loading="lazy"><figcaption>${p[1]}</figcaption></figure>`).join("");
 
 // The CV button appears once a file named Arnab_Saha_CV.pdf is uploaded beside this page.
