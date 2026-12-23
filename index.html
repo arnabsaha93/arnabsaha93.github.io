@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Arnab Saha</title>
-<meta name="description" content="Arnab Saha, Senior Lecturer in Electrical and Electronic Engineering. Research on plasmonic biosensors, 2D materials and computational nanophotonics.">
+<meta name="description" content="Arnab Saha, Senior Lecturer in Electrical and Electronic Engineering, seeking a PhD position in photonics, metamaterials or semiconductor optoelectronic devices.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
@@ -40,7 +40,7 @@ input{display:block;width:100%;height:44px;margin:0;accent-color:var(--red)}
 #dot{position:absolute;width:16px;height:16px;margin:-8px;border-radius:50%;background:var(--red);border:2px solid #fff}
 .ax{display:flex;justify-content:space-between;font-size:15px}
 .note{font-size:15px;color:var(--soft);margin-top:12px}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}.three p{margin-top:10px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(28px,5vw,72px)}.pair p{margin-top:10px}.next{margin-top:clamp(40px,5vw,64px)}
 ol,ul{list-style:none;margin:0;padding:0}
 #pubs li,.row{display:grid;grid-template-columns:110px minmax(0,1fr);gap:4px 24px;padding:18px 0;border-top:1px solid var(--line)}
 #pubs a{font-weight:600;font-size:18px;line-height:1.35}
@@ -48,7 +48,7 @@ ol,ul{list-style:none;margin:0;padding:0}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px clamp(28px,5vw,72px)}
 .two h3{margin-bottom:16px;font-size:24px}.row b{display:block}
 .contact h2{margin-bottom:12px}
-@media(max-width:860px){.hero .in,.lab,.two,.three{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.hero .in,.lab,.two,.pair{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.scene text{font-size:24px}#pubs li,.row{grid-template-columns:minmax(0,1fr)}nav .in{column-gap:16px}nav a{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -59,8 +59,9 @@ ol,ul{list-style:none;margin:0;padding:0}
 <header class="band red hero"><div class="in">
 <div>
 <div class="who"><img src="arnab-saha.jpg" width="640" height="640" alt="Portrait of Arnab Saha"><h1>Arnab Saha</h1></div>
-<p>I design plasmonic biosensors and model 2D materials, using computational electromagnetics and molecular dynamics.</p>
-<p>Senior Lecturer and Coordinator, Department of EEE, Canadian University of Bangladesh. I am seeking a PhD position.</p>
+<p>I am an electrical engineer working on photonics and semiconductor devices. I use numerical modelling to study how light and heat behave in nanoscale structures.</p>
+<p>I am seeking a PhD position in photonics, metamaterials or semiconductor optoelectronic devices, where I can move from simulation to fabrication and measurement.</p>
+<p>Senior Lecturer and Coordinator, Department of EEE, Canadian University of Bangladesh.</p>
 <div class="links"><a href="mailto:arnaabsaha@gmail.com">Email me</a><a href="https://scholar.google.com/citations?user=x9kMF-IAAAAJ&hl=en">Google Scholar</a><a href="https://www.researchgate.net/profile/Arnab-Saha-26">ResearchGate</a><a href="https://www.linkedin.com/in/arnab-saha-s93/">LinkedIn</a></div>
 </div>
 <svg class="scene" viewBox="0 0 600 420" role="img" aria-label="A surface plasmon resonance sensor: a laser passes through a glass prism and reflects from a thin silver film beneath a liquid sample">
@@ -95,13 +96,18 @@ ol,ul{list-style:none;margin:0;padding:0}
 <p class="note">Textbook model: BK7 glass, 50 nm silver, 633 nm light. It illustrates the principle and is not a result from my papers.</p></div>
 </div></section>
 
-<section class="band" id="research"><div class="in"><h2>Research</h2>
-<div class="three">
-<div><h3>Plasmonic biosensors</h3><p>I design multilayer surface plasmon resonance sensors for label-free detection. My M.Sc. thesis modelled a BaTiO₃/Ag/black phosphorus stack for detecting cancer cells. Related work covers urine glucose, formalin and tuberculosis.</p></div>
-<div><h3>2D materials</h3><p>I study how atomically thin layers such as black phosphorus, graphene and transition metal dichalcogenides change the sensitivity of plasmonic structures.</p></div>
-<div><h3>Nanoscale heat transport</h3><p>My B.Sc. thesis used equilibrium molecular dynamics to study thermal transport in silicon carbide nanoribbons, where thermal conductivity governs heat dissipation in devices.</p></div>
+<section class="band" id="research"><div class="in"><h2>What I have done</h2>
+<div class="pair">
+<div><h3>Nanophotonics and plasmonic sensors</h3><p>For my M.Sc., I designed and simulated a BaTiO₃/Ag/black phosphorus sensor for label-free detection of cancer cells, using the transfer matrix method and FDTD. Related papers cover glucose, formalin and tuberculosis sensing.</p></div>
+<div><h3>Thermal transport in 2D materials</h3><p>For my B.Sc., I used equilibrium molecular dynamics to analyse heat transport in silicon carbide nanoribbons. This matters because heat limits the performance of semiconductor devices.</p></div>
 </div>
-<p style="margin-top:32px"><b>Wider interests:</b> computational electromagnetics (FDTD, TMM), semiconductor devices and photovoltaics.</p>
+<h2 class="next">What I want to do in my PhD</h2>
+<div class="pair">
+<div><h3>Photonics and plasmonics</h3><p>Integrated photonics, light–matter interaction and optical sensing.</p></div>
+<div><h3>Metamaterials and metasurfaces</h3><p>Resonant structures that control light, including at terahertz frequencies.</p></div>
+<div><h3>Semiconductor optoelectronic devices</h3><p>Photodetectors, modulators and solar cells.</p></div>
+<div><h3>Wide-bandgap devices and heat</h3><p>Self-heating and thermal management in power and RF electronics.</p></div>
+</div>
 </div></section>
 
 <section class="band" id="publications" style="padding-top:0"><div class="in"><h2>Publications</h2><ol id="pubs"></ol><p class="note">* Corresponding author</p></div></section>
