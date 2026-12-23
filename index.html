@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="only light">
 <title>Arnab Saha</title>
 <meta name="description" content="Arnab Saha, Senior Lecturer in Electrical and Electronic Engineering, seeking a PhD position in photonics, metamaterials, or semiconductor optoelectronic devices.">
 <style>
 /* Same typeface as my CV */
-.in{max-width:1000px;margin:0 auto;padding:0 20px}body{margin:0;background:#fff;color:#222;font:17px/1.5 "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}.in{max-width:1000px;margin:0 auto;padding:0 20px}body{margin:0;background:#fff;color:#222;font:17px/1.5 "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif}
 a{color:#0b5f73}a:hover{color:#b8162f}
 h1,h2,h3{color:#a3122a;line-height:1.25}
 h1{font-size:38px;margin:0 0 4px}
@@ -43,12 +44,20 @@ label{display:block}input{display:block;width:100%;height:32px;margin:0 0 6px;ac
 .ax{display:flex;justify-content:space-between;font-size:14px}
 .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
 figure{margin:0}figure img{width:100%;height:auto;display:block}figcaption{font-size:14px;line-height:1.35;color:#555;margin-top:4px}
-#publications ul{list-style:none;padding:0}#publications li{position:relative;padding-left:42px;margin-bottom:14px;line-height:1.4}#publications .no{position:absolute;left:0;color:#a3122a}#publications li>a{font-weight:bold;text-decoration:none}#publications li>a:hover{text-decoration:underline}#publications span{display:block;font-size:16px}#publications h3{margin-bottom:8px}
+#publications ul{list-style:none;padding:0}#publications li{position:relative;padding-left:50px;margin-bottom:14px;line-height:1.4}#publications .no{position:absolute;left:0;color:#a3122a}#publications li>a{font-weight:bold;text-decoration:none}#publications li>a:hover{text-decoration:underline}#publications span{display:block;font-size:16px}#publications h3{margin-bottom:8px}
 .figs{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:16px}.figs img{height:225px;object-fit:contain;background:#fff}.figs figcaption{font-size:15px;color:#222;margin-top:8px}
+.shots button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.shots button:focus-visible,#view :focus-visible{outline:3px solid #4aa3b8;outline-offset:2px}
+#view{position:fixed;top:0;left:0;width:100%;height:100%;max-width:none;max-height:none;box-sizing:border-box;margin:0;padding:0;border:0;background:#111;color:#fff}#view[open]{display:flex;flex-direction:column}
+#view img{flex:1 1 0;min-height:0;width:100%;object-fit:contain}#view p{margin:8px 14px;font-size:15px;line-height:1.35;text-align:center}
+#view .bar{display:flex;gap:6px;width:100%;max-width:480px;box-sizing:border-box;margin:0 auto;padding:0 10px 14px;padding-bottom:calc(14px + env(safe-area-inset-bottom,0px))}#view .bar>*{flex:1 1 auto;box-sizing:border-box;margin:0;font-family:inherit;font-size:14px;line-height:1.3;text-align:center;padding:10px 4px;border:1px solid #888;background:#222;color:#fff;text-decoration:none;cursor:pointer}#view .bar a{background:#b8162f;border-color:#b8162f}
+@media(max-width:800px){
+nav{font-size:15px}nav .in{display:grid;grid-template-columns:repeat(3,auto);gap:1px;padding:0;background:#d9707f}nav a{padding:9px 2px;border:0;background:#b8162f;text-align:center}@media(hover:hover){nav a:hover{background:#a3122a}}nav a[aria-current]{background:#fff;color:#a3122a;font-weight:bold}nav a[href="#beyond"] i{display:none}section,footer,#background{scroll-margin-top:100px}
+}
 @media(max-width:620px){
 header .in{flex-direction:column;align-items:flex-start;gap:16px}header img{width:130px}h1{font-size:32px}.cols{grid-template-columns:minmax(0,1fr);gap:28px}
 .demo,.figs{grid-template-columns:1fr}.figs img{height:auto}.shots{grid-template-columns:1fr 1fr}
-nav{font-size:14px}nav .in{gap:0;justify-content:space-between}nav a:last-child,nav a[href="#beyond"] i{display:none}#demo{padding:16px}
+#demo{padding:16px}
 td{display:block}td:first-child{width:auto;padding-bottom:0}td+td{padding-top:0;padding-bottom:10px}
 }
 </style>
@@ -162,6 +171,8 @@ td{display:block}td:first-child{width:auto;padding-bottom:0}td+td{padding-top:0;
 <p>I welcome messages about PhD positions and research collaboration: <a href="mailto:arnaabsaha@gmail.com">arnaabsaha@gmail.com</a></p>
 <p class="small">Dhaka, Bangladesh. Last updated December 2026.</p></div></footer>
 
+<dialog id="view" aria-label="Travel photo"><img id="big" alt=""><p id="cap"></p><div class="bar"><button id="prev">Previous</button><button id="next">Next</button><a id="save" download>Download</a><button id="shut">Close</button></div></dialog>
+
 <script>
 {
 // Publications: add a new paper by copying one line. [year, title, authors, venue, DOI, optional note]
@@ -187,8 +198,21 @@ const travel=[
 ["travel-4.jpg","A hill village in Remakri, Bandarban, October 2023"],
 ["travel-5.jpg","Hilltop viewpoint in Remakri, Bandarban, October 2023"],
 ["travel-6.jpg","Shela River, Sundarbans mangrove forest, November 2025"]];
-$("shots").innerHTML=travel.map(p=>`<figure><img src="${p[0]}" alt="${p[1]}" loading="lazy"><figcaption>${p[1]}</figcaption></figure>`).join("");
+$("shots").innerHTML=travel.map((p,i)=>`<figure><button data-i="${i}" aria-label="Open photo: ${p[1]}"><img src="${p[0]}" alt="${p[1]}" loading="lazy"></button><figcaption>${p[1]}</figcaption></figure>`).join("");
 
+// Photo gallery: opens the full-size photo (travel-1-full.jpg and so on) across the whole screen
+let shot=0,sx=null;
+function view(i){
+  shot=(i+travel.length)%travel.length;const [f,c]=travel[shot];
+  const full=f.replace(".jpg","-full.jpg");const here=shot,im=new Image();$("big").src=f;im.onload=()=>{if(shot===here)$("big").src=full};im.src=full;$("big").alt=c;$("cap").textContent=c+" ("+(shot+1)+" of "+travel.length+")";
+  $("save").href=full;$("save").download="arnab-saha-"+f;
+}
+$("shots").onclick=e=>{const b=e.target.closest("button");if(!b)return;const i=+b.dataset.i;if($("view").showModal){view(i);$("view").showModal()}else location.href=travel[i][0].replace(".jpg","-full.jpg")};
+$("prev").onclick=()=>view(shot-1);$("next").onclick=()=>view(shot+1);$("shut").onclick=()=>$("view").close();
+$("view").onclick=e=>{if(e.target===$("view"))$("view").close()};
+$("view").onkeydown=e=>{if(e.key==="ArrowLeft")view(shot-1);if(e.key==="ArrowRight")view(shot+1)};
+$("big").addEventListener("touchstart",e=>{sx=e.touches.length===1?e.touches[0].clientX:null},{passive:true});
+$("big").addEventListener("touchend",e=>{if(sx===null)return;const d=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(d)>50)view(shot+(d<0?1:-1))});
 // Underline the menu item for the section being read
 const tabs=[...document.querySelectorAll("nav a")];
 let picked=null;
