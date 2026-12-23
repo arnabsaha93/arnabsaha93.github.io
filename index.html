@@ -26,6 +26,7 @@ nav a{color:#fff;text-decoration:none;font-weight:600;line-height:44px}nav a:hov
 .hero{padding-top:clamp(24px,3vw,44px)}
 .hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:center}
 .hero p{margin-top:18px;font-size:19px}
+.who{display:flex;align-items:center;gap:24px}.who img{width:clamp(112px,14vw,168px);height:auto;flex:none;border:4px solid #fff}
 .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 .links a{border:2px solid #fff;padding:8px 16px;font-weight:600;text-decoration:none}
 .links a:first-child,.links a:hover{background:#fff;color:#a81029}
@@ -57,7 +58,7 @@ ol,ul{list-style:none;margin:0;padding:0}
 
 <header class="band red hero"><div class="in">
 <div>
-<h1>Arnab Saha</h1>
+<div class="who"><img src="arnab-saha.jpg" width="640" height="640" alt="Portrait of Arnab Saha"><h1>Arnab Saha</h1></div>
 <p>I design plasmonic biosensors and model 2D materials, using computational electromagnetics and molecular dynamics.</p>
 <p>Senior Lecturer and Coordinator, Department of EEE, Canadian University of Bangladesh. I am seeking a PhD position.</p>
 <div class="links"><a href="mailto:arnaabsaha@gmail.com">Email me</a><a href="https://scholar.google.com/citations?user=x9kMF-IAAAAJ&hl=en">Google Scholar</a><a href="https://www.researchgate.net/profile/Arnab-Saha-26">ResearchGate</a><a href="https://www.linkedin.com/in/arnab-saha-s93/">LinkedIn</a></div>
@@ -109,7 +110,7 @@ ol,ul{list-style:none;margin:0;padding:0}
 <div><h3>Education</h3>
 <div class="row"><span class="when">2024 – 2026</span><div><b>M.Sc. in Electrical and Electronic Engineering</b>Khulna University of Engineering and Technology (KUET). CGPA 3.83/4.00. Supervisor: Md. Tawabur Rahman, PhD, NanoSense Research Group.</div></div>
 <div class="row"><span class="when">2015 – 2019</span><div><b>B.Sc. in Electrical and Electronic Engineering</b>KUET. CGPA 3.86/4.00. Supervisor: Md. Sherajul Islam, PhD, Computational Nanomaterials Laboratory.</div></div>
-<div class="row"><span class="when">Nov 2025</span><div><b>Semiconductor Fabrication 101</b>Online certification, Purdue University, UT Austin and Intel Corporation.</div></div></div>
+<div class="row"><span class="when">Nov 2025</span><div><b>Semiconductor Fabrication 101</b>Online certification, Purdue University, UT Austin and Intel Corporation. <a href="semiconductor-fabrication-101.jpg">View certificate</a></div></div></div>
 <div><h3>Teaching</h3>
 <div class="row"><span class="when">2023 – now</span><div><b>Senior Lecturer and Coordinator, EEE</b>Canadian University of Bangladesh. Core electronics courses and co-supervision of final-year theses.</div></div>
 <div class="row"><span class="when">2019 – 2023</span><div><b>Lecturer, EEE</b>Daffodil International University. Core electronics courses and co-supervision of final-year theses.</div></div></div>
@@ -119,8 +120,9 @@ ol,ul{list-style:none;margin:0;padding:0}
 <div class="row"><span class="when">Code</span><div>C, C++, MATLAB</div></div>
 <div class="row"><span class="when">Drawing</span><div>AutoCAD, OVITO</div></div></div>
 <div><h3>Awards and leadership</h3>
-<div class="row"><span class="when">2017</span><div>Dean’s List Award, KUET</div></div>
-<div class="row"><span class="when">2017</span><div>General Secretary, EEE Association, KUET</div></div>
+<div class="row"><span class="when">2017</span><div>Dean’s List Award, KUET, for the 2015–16 session</div></div>
+<div class="row"><span class="when">2016 – 2017</span><div>General Secretary, EEE Association, KUET</div></div>
+<div class="row"><span class="when">2014 – 2015</span><div>Class Representative, Department of EEE, KUET</div></div>
 <div class="row"><span class="when">2012 – 2014</span><div>Scholarship of Merit, Board of Intermediate and Secondary Education, Jashore</div></div></div>
 </div></section>
 
@@ -129,18 +131,18 @@ ol,ul{list-style:none;margin:0;padding:0}
 
 <script>
 {
-// Publications: add a new paper by copying one line. [year, title, authors, venue, DOI]
+// Publications: add a new paper by copying one line. [year, title, authors, venue, DOI, optional note]
 const pubs=[
 ["2026","Design and Analysis of a Highly Sensitive SPR Biosensor for Label-Free Tuberculosis Diagnosis","M. Siddik, M. S. Z. Chowdhury, F. Gulandaz, Arnab Saha, R. R. Mahmud, F. Ahmed","IEEE MARSCON 2026 (conference)","10.1109/MARSCON68779.2026.11824702"],
 ["2026","Performance Enhancement of a Prism-Based Label-Free SPR Biosensor Using Cu/Si₃N₄/Al₂O₃ Multilayer Structure for Cancer Detection","M. N. Islam, M. T. Rahman, A.-H. Moon, M. E. H. Sourav, B. Dey, Arnab Saha","Nanoscale Advances","10.1039/D6NA00669H"],
 ["2026","Theoretical Modeling and Numerical Performance Analysis of a Cu/ZnO/Graphene SPR Sensor for Formalin Detection","D. Banik, B. Dey, F. Rikta, Arnab Saha*","Next Research","10.1016/j.nexres.2026.102509"],
 ["2026","Enhanced urine glucose sensing using two-dimensional TMDCs-based SPR biosensor","B. Dey, M. T. Rahman, Arnab Saha","Scientific Reports","10.1038/s41598-026-40664-7"],
-["2025","Label-Free, Ultra-Sensitive SPR Refractive Index Sensor Using Si₃N₄/Ag/BP Heterostructure","Arnab Saha, B. Dey, M. T. Rahman","7th EICT 2025, IEEE (conference)","10.1109/EICT68394.2025.11355528"],
+["2025","Label-Free, Ultra-Sensitive SPR Refractive Index Sensor Using Si₃N₄/Ag/BP Heterostructure","Arnab Saha, B. Dey, M. T. Rahman","7th EICT 2025, IEEE (conference)","10.1109/EICT68394.2025.11355528","Presented by Arnab Saha, 18–20 December 2025"],
 ["2025","Sensitivity enhancement of surface plasmon resonance sensor employing 2D black phosphorus: an analytical insight","Arnab Saha, B. Dey, M. S. Islam, M. Tago, T. Makino","Japanese Journal of Applied Physics","10.35848/1347-4065/ae1143"],
 ["2025","A high-performance BaTiO₃/Ag/BP-based plasmonic biosensor for label-free detection of cancer biomarkers","Arnab Saha, M. T. Rahman, B. Dey","Sensors and Actuators A: Physical","10.1016/j.sna.2025.117121"],
 ["2020","Molecular dynamics study of thermal transport in single-layer silicon carbide nanoribbons","M. S. Islam, A. S. M. Jannatul Islam, O. Mahamud, Arnab Saha, N. Ferdous, J. Park, A. Hashimoto","AIP Advances","10.1063/1.5131296"]];
 const $=id=>document.getElementById(id);
-$("pubs").innerHTML=pubs.map(p=>`<li><span class="when">${p[0]}</span><div><a href="https://doi.org/${p[4]}">${p[1]}</a><p class="by">${p[2].replace("Arnab Saha","<b>Arnab Saha</b>")}. <i>${p[3]}</i></p></div></li>`).join("");
+$("pubs").innerHTML=pubs.map(p=>`<li><span class="when">${p[0]}</span><div><a href="https://doi.org/${p[4]}">${p[1]}</a><p class="by">${p[2].replace("Arnab Saha","<b>Arnab Saha</b>")}. <i>${p[3]}</i>${p[5]?". "+p[5]:""}</p></div></li>`).join("");
 
 // Three-layer Fresnel reflectance, p-polarised. Complex numbers are [re, im].
 const mul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]],add=(a,b)=>[a[0]+b[0],a[1]+b[1]],sub=(a,b)=>[a[0]-b[0],a[1]-b[1]];
