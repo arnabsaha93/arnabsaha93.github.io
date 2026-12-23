@@ -159,7 +159,7 @@ const $=id=>document.getElementById(id);
 $("pubs").innerHTML=pubs.map(p=>`<li><span class="when">${p[0]}</span><div><a href="https://doi.org/${p[4]}">${p[1]}</a><p class="by">${p[2].replace("Arnab Saha","<b>Arnab Saha</b>")}. <i>${p[3]}</i>${p[5]?". "+p[5]:""}</p></div></li>`).join("");
 
 // YouTube channel: paste the full address between the quotes and the link appears.
-const youtube="";
+const youtube="https://www.youtube.com/@odysseywitharnab";
 if(youtube){$("yt").href=youtube;$("yt").hidden=false}
 
 // Travel photos: [file name, caption]
