@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Arnab Saha</title>
-<meta name="description" content="Arnab Saha, Senior Lecturer in Electrical and Electronic Engineering, seeking a PhD position in photonics, metamaterials or semiconductor optoelectronic devices.">
+<meta name="description" content="Arnab Saha, Senior Lecturer in Electrical and Electronic Engineering, seeking a PhD position in photonics, metamaterials, or semiconductor optoelectronic devices.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
@@ -29,6 +29,7 @@ nav a{color:#fff;text-decoration:none;font-weight:600;line-height:44px}nav a:hov
 .who{display:flex;align-items:center;gap:24px}.who img{width:clamp(112px,14vw,168px);height:auto;flex:none;border:4px solid #fff}
 .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 .links a{border:2px solid #fff;padding:8px 16px;font-weight:600;text-decoration:none}
+.links a[hidden]{display:none}
 .links a:first-child,.links a:hover{background:#fff;color:#a81029}
 .scene{display:block;width:100%;height:auto}.scene text{font:600 17px "Source Sans 3",sans-serif;fill:#fff}
 .aqua{background:var(--aqua)}
@@ -47,22 +48,23 @@ ol,ul{list-style:none;margin:0;padding:0}
 .when{color:var(--soft)}.by{color:var(--soft);margin-top:4px;max-width:80ch}.by b{color:var(--ink)}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px clamp(28px,5vw,72px)}
 .two h3{margin-bottom:16px;font-size:24px}.row b{display:block}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px;margin-top:28px}.shots:empty{display:none}.shots figure{margin:0}.shots img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.shots figcaption{margin-top:6px;color:var(--soft)}
 .contact h2{margin-bottom:12px}
 @media(max-width:860px){.hero .in,.lab,.two,.pair{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.scene text{font-size:24px}#pubs li,.row{grid-template-columns:minmax(0,1fr)}nav .in{column-gap:16px}nav a{font-size:16px}}
+@media(max-width:560px){.scene text{font-size:24px}#pubs li,.row{grid-template-columns:minmax(0,1fr)}nav .in{column-gap:0;justify-content:space-between}nav a{font-size:15px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
-<body>
-<nav aria-label="Main"><div class="in"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#background">Background</a><a href="#contact">Contact</a></div></nav>
+<body id="top">
+<nav aria-label="Main"><div class="in"><a href="#top">Home</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#background">Background</a><a href="#contact">Contact</a></div></nav>
 
 <header class="band red hero"><div class="in">
 <div>
 <div class="who"><img src="arnab-saha.jpg" width="640" height="640" alt="Portrait of Arnab Saha"><h1>Arnab Saha</h1></div>
-<p>I am an electrical engineer working on photonics and semiconductor devices. I use numerical modelling to study how light and heat behave in nanoscale structures.</p>
-<p>I am seeking a PhD position in photonics, metamaterials or semiconductor optoelectronic devices, where I can move from simulation to fabrication and measurement.</p>
+<p>I am an electrical engineer working on photonics and semiconductor devices. I use numerical modeling to study how light and heat behave in nanoscale structures.</p>
+<p>I am seeking a PhD position in photonics, metamaterials, or semiconductor optoelectronic devices, where I can move from simulation to fabrication and measurement.</p>
 <p>Senior Lecturer and Coordinator, Department of EEE, Canadian University of Bangladesh.</p>
-<div class="links"><a href="mailto:arnaabsaha@gmail.com">Email me</a><a href="https://scholar.google.com/citations?user=x9kMF-IAAAAJ&hl=en">Google Scholar</a><a href="https://www.researchgate.net/profile/Arnab-Saha-26">ResearchGate</a><a href="https://www.linkedin.com/in/arnab-saha-s93/">LinkedIn</a></div>
+<div class="links"><a href="mailto:arnaabsaha@gmail.com">Email me</a><a href="https://scholar.google.com/citations?user=x9kMF-IAAAAJ&hl=en">Google Scholar</a><a href="https://www.researchgate.net/profile/Arnab-Saha-26">ResearchGate</a><a href="https://www.linkedin.com/in/arnab-saha-s93/">LinkedIn</a><a id="cv-link" href="Arnab_Saha_CV.pdf" hidden>CV</a></div>
 </div>
 <svg class="scene" viewBox="0 0 600 420" role="img" aria-label="A surface plasmon resonance sensor: a laser passes through a glass prism and reflects from a thin silver film beneath a liquid sample">
 <defs>
@@ -84,6 +86,25 @@ ol,ul{list-style:none;margin:0;padding:0}
 </svg>
 </div></header>
 
+<section class="band" id="news" style="padding-bottom:0"><div class="in"><h2>News</h2>
+<div class="row"><span class="when">2026</span><div>New papers published in Scientific Reports, Nanoscale Advances, and Next Research.</div></div>
+<div class="row"><span class="when">Dec 2025</span><div>Presented our Si₃N₄/Ag/BP refractive index sensor at the 7th EICT conference.</div></div>
+<div class="row"><span class="when">Nov 2025</span><div>Completed Semiconductor Fabrication 101, offered by Purdue University, UT Austin, and Intel.</div></div>
+</div></section>
+<section class="band" id="research"><div class="in"><h2>What I have done</h2>
+<div class="pair">
+<div><h3>Nanophotonics and plasmonic sensors</h3><p>For my M.Sc., I designed and simulated a BaTiO₃/Ag/black phosphorus sensor for label-free detection of cancer cells, using the transfer matrix method and FDTD. Related papers cover glucose, formalin, and tuberculosis sensing.</p></div>
+<div><h3>Thermal transport in 2D materials</h3><p>For my B.Sc., I used equilibrium molecular dynamics to analyze heat transport in silicon carbide nanoribbons. This matters because heat limits the performance of semiconductor devices.</p></div>
+</div>
+<h2 class="next">What I want to do in my PhD</h2>
+<div class="pair">
+<div><h3>Photonics and plasmonics</h3><p>Integrated photonics, light–matter interaction, and optical sensing.</p></div>
+<div><h3>Metamaterials and metasurfaces</h3><p>Resonant structures that control light, including at terahertz frequencies.</p></div>
+<div><h3>Semiconductor optoelectronic devices</h3><p>Photodetectors, modulators, and solar cells.</p></div>
+<div><h3>Wide-bandgap devices and heat</h3><p>Self-heating and thermal management in power and RF electronics.</p></div>
+</div>
+</div></section>
+
 <section class="band aqua"><div class="in lab">
 <div><h2>Try the sensor</h2>
 <p>At one angle the light drives electrons along the silver film and the reflection almost vanishes. Change the sample and that angle moves. This shift is what the sensor measures.</p>
@@ -96,27 +117,13 @@ ol,ul{list-style:none;margin:0;padding:0}
 <p class="note">Textbook model: BK7 glass, 50 nm silver, 633 nm light. It illustrates the principle and is not a result from my papers.</p></div>
 </div></section>
 
-<section class="band" id="research"><div class="in"><h2>What I have done</h2>
-<div class="pair">
-<div><h3>Nanophotonics and plasmonic sensors</h3><p>For my M.Sc., I designed and simulated a BaTiO₃/Ag/black phosphorus sensor for label-free detection of cancer cells, using the transfer matrix method and FDTD. Related papers cover glucose, formalin and tuberculosis sensing.</p></div>
-<div><h3>Thermal transport in 2D materials</h3><p>For my B.Sc., I used equilibrium molecular dynamics to analyse heat transport in silicon carbide nanoribbons. This matters because heat limits the performance of semiconductor devices.</p></div>
-</div>
-<h2 class="next">What I want to do in my PhD</h2>
-<div class="pair">
-<div><h3>Photonics and plasmonics</h3><p>Integrated photonics, light–matter interaction and optical sensing.</p></div>
-<div><h3>Metamaterials and metasurfaces</h3><p>Resonant structures that control light, including at terahertz frequencies.</p></div>
-<div><h3>Semiconductor optoelectronic devices</h3><p>Photodetectors, modulators and solar cells.</p></div>
-<div><h3>Wide-bandgap devices and heat</h3><p>Self-heating and thermal management in power and RF electronics.</p></div>
-</div>
-</div></section>
-
-<section class="band" id="publications" style="padding-top:0"><div class="in"><h2>Publications</h2><ol id="pubs"></ol><p class="note">* Corresponding author</p></div></section>
+<section class="band" id="publications"><div class="in"><h2>Publications</h2><ol id="pubs"></ol><p class="note">* Corresponding author</p></div></section>
 
 <section class="band aqua" id="background"><div class="in two">
 <div><h3>Education</h3>
-<div class="row"><span class="when">2024 – 2026</span><div><b>M.Sc. in Electrical and Electronic Engineering</b>Khulna University of Engineering and Technology (KUET). CGPA 3.83/4.00. Supervisor: Md. Tawabur Rahman, PhD, NanoSense Research Group.</div></div>
-<div class="row"><span class="when">2015 – 2019</span><div><b>B.Sc. in Electrical and Electronic Engineering</b>KUET. CGPA 3.86/4.00. Supervisor: Md. Sherajul Islam, PhD, Computational Nanomaterials Laboratory.</div></div>
-<div class="row"><span class="when">Nov 2025</span><div><b>Semiconductor Fabrication 101</b>Online certification, Purdue University, UT Austin and Intel Corporation. <a href="semiconductor-fabrication-101.jpg">View certificate</a></div></div></div>
+<div class="row"><span class="when">2024 – 2026</span><div><b>M.Sc. in Electrical and Electronic Engineering</b>Khulna University of Engineering and Technology (KUET). GPA 3.83/4.00. Supervisor: Md. Tawabur Rahman, PhD, NanoSense Research Group.</div></div>
+<div class="row"><span class="when">2015 – 2019</span><div><b>B.Sc. in Electrical and Electronic Engineering</b>KUET. GPA 3.86/4.00. Supervisor: Md. Sherajul Islam, PhD, Computational Nanomaterials Laboratory.</div></div>
+<div class="row"><span class="when">Nov 2025</span><div><b>Semiconductor Fabrication 101</b>Online certification, Purdue University, UT Austin, and Intel Corporation. <a href="semiconductor-fabrication-101.jpg">View certificate</a></div></div></div>
 <div><h3>Teaching</h3>
 <div class="row"><span class="when">2023 – now</span><div><b>Senior Lecturer and Coordinator, EEE</b>Canadian University of Bangladesh. Core electronics courses and co-supervision of final-year theses.</div></div>
 <div class="row"><span class="when">2019 – 2023</span><div><b>Lecturer, EEE</b>Daffodil International University. Core electronics courses and co-supervision of final-year theses.</div></div></div>
@@ -132,8 +139,9 @@ ol,ul{list-style:none;margin:0;padding:0}
 <div class="row"><span class="when">2012 – 2014</span><div>Scholarship of Merit, Board of Intermediate and Secondary Education, Jashore</div></div></div>
 </div></section>
 
+<section class="band" id="travel"><div class="in"><h2>Outside research</h2><p>I love traveling and seeing new places.</p><div class="shots" id="shots"></div></div></section>
 <footer class="band red contact" id="contact"><div class="in"><h2>Contact</h2><p>I welcome messages about PhD positions and research collaboration.</p>
-<div class="links"><a href="mailto:arnaabsaha@gmail.com">arnaabsaha@gmail.com</a></div><p style="margin-top:28px">Dhaka, Bangladesh</p></div></footer>
+<div class="links"><a href="mailto:arnaabsaha@gmail.com">arnaabsaha@gmail.com</a></div><p style="margin-top:28px">Dhaka, Bangladesh. Last updated December 2026.</p></div></footer>
 
 <script>
 {
@@ -149,6 +157,13 @@ const pubs=[
 ["2020","Molecular dynamics study of thermal transport in single-layer silicon carbide nanoribbons","M. S. Islam, A. S. M. Jannatul Islam, O. Mahamud, Arnab Saha, N. Ferdous, J. Park, A. Hashimoto","AIP Advances","10.1063/1.5131296"]];
 const $=id=>document.getElementById(id);
 $("pubs").innerHTML=pubs.map(p=>`<li><span class="when">${p[0]}</span><div><a href="https://doi.org/${p[4]}">${p[1]}</a><p class="by">${p[2].replace("Arnab Saha","<b>Arnab Saha</b>")}. <i>${p[3]}</i>${p[5]?". "+p[5]:""}</p></div></li>`).join("");
+
+// Travel photos: [file name, caption]
+const travel=[];
+$("shots").innerHTML=travel.map(p=>`<figure><img src="${p[0]}" alt="${p[1]}" loading="lazy"><figcaption>${p[1]}</figcaption></figure>`).join("");
+
+// The CV button appears once a file named Arnab_Saha_CV.pdf is uploaded beside this page.
+fetch("Arnab_Saha_CV.pdf",{method:"HEAD",cache:"no-cache"}).then(r=>{if(r.ok)$("cv-link").hidden=false}).catch(()=>{});
 
 // Three-layer Fresnel reflectance, p-polarised. Complex numbers are [re, im].
 const mul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]],add=(a,b)=>[a[0]+b[0],a[1]+b[1]],sub=(a,b)=>[a[0]-b[0],a[1]-b[1]];
